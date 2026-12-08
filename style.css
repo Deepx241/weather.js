@@ -1,0 +1,235 @@
+
+/* =========================
+   1. General Reset
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f172a, #1e293b, #312e81);
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+/* =========================
+   2. Main Weather App
+========================= */
+
+.weather-app {
+    width: 100%;
+    max-width: 480px;
+
+    padding: 35px;
+    border-radius: 20px;
+
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* =========================
+   3. Header
+========================= */
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+/* =========================
+   4. Search Section
+========================= */
+
+.search-box {
+    margin-bottom: 20px;
+}
+
+.search-box label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #cbd5e1;
+}
+
+.search-controls {
+    display: flex;
+    gap: 10px;
+}
+
+#city-input {
+    flex: 1;
+    min-width: 0;
+
+    padding: 13px 15px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+
+    font-size: 15px;
+    outline: none;
+}
+
+#city-input::placeholder {
+    color: #94a3b8;
+}
+
+#city-input:focus {
+    border-color: #818cf8;
+    box-shadow: 0 0 0 3px rgba(129, 140, 248, 0.15);
+}
+
+#search-btn {
+    padding: 13px 18px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #6366f1;
+    color: white;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#search-btn:hover {
+    background: #4f46e5;
+    transform: translateY(-2px);
+}
+
+#search-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* =========================
+   5. Loading and Error
+========================= */
+
+#loading {
+    text-align: center;
+    color: #93c5fd;
+    margin: 15px 0;
+}
+
+#error-message {
+    text-align: center;
+    color: #fca5a5;
+    margin: 15px 0;
+}
+
+/* =========================
+   6. Weather Container
+========================= */
+
+#weather-container {
+    margin-top: 25px;
+    text-align: center;
+}
+
+#city-name {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.temperature-section {
+    padding: 20px 0;
+}
+
+#temperature {
+    font-size: 65px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+#weather-condition {
+    color: #cbd5e1;
+    font-size: 18px;
+}
+
+/* =========================
+   7. Weather Details
+========================= */
+
+.weather-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+
+    margin-top: 25px;
+}
+
+.weather-card {
+    padding: 20px 10px;
+
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.08);
+
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.weather-card h3 {
+    color: #cbd5e1;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.weather-card p {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* =========================
+   8. Responsive Design
+========================= */
+
+@media (max-width: 480px) {
+
+    .weather-app {
+        padding: 25px 18px;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    #temperature {
+        font-size: 52px;
+    }
+
+    .search-controls {
+        flex-direction: column;
+    }
+
+    #search-btn {
+        width: 100%;
+    }
+}

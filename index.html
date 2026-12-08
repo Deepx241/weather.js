@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather App</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="weather-app">
+
+        <header>
+            <h1>Weather App</h1>
+            <p>Check the weather of any city</p>
+        </header>
+
+        <!-- City Search Section -->
+        <section class="search-box">
+
+            <label for="city-input">Enter city name</label>
+
+            <div class="search-controls">
+                <input
+                    type="text"
+                    id="city-input"
+                    placeholder="e.g. Surat, Ahmedabad, Mumbai"
+                    autocomplete="off"
+                >
+
+                <button type="button" id="search-btn">
+                    Search
+                </button>
+            </div>
+
+        </section>
+
+        <!-- Loading Message -->
+        <p id="loading" aria-live="polite"></p>
+
+        <!-- Error Message -->
+        <p id="error-message" role="alert"></p>
+
+        <!-- Weather Information -->
+        <main id="weather-container">
+
+            <h2 id="city-name"></h2>
+
+            <div class="temperature-section">
+                <h1 id="temperature"></h1>
+                <p id="weather-condition"></p>
+            </div>
+
+            <!-- Additional Weather Details -->
+            <div class="weather-details">
+
+                <div class="weather-card">
+                    <h3>Humidity</h3>
+                    <p id="humidity"></p>
+                </div>
+
+                <div class="weather-card">
+                    <h3>Wind Speed</h3>
+                    <p id="wind-speed"></p>
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
